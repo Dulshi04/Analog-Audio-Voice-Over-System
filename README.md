@@ -48,15 +48,6 @@ The board is implemented on a 4-layer stack-up (`Signal – GND – PWR – Sign
 | :---: | :---: |
 | ![Internal Power Plane](images/PWR.jpg) | ![Bottom Signal Layer](images/bottom.jpg) |
 
----
-
-## Final Enclosure & Hardware
-
-| SolidWorks Two-Part Enclosure CAD | Fabricated & Assembled Unit |
-| :---: | :---: |
-| ![SolidWorks 3D Enclosure CAD](images/enclosure1.jpeg) | ![Assembled 3D Printed Enclosure](images/enclosure_p.jpg) |
-
----
 
 ## Repository Structure
 
