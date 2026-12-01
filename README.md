@@ -30,7 +30,7 @@ Designed for Public Address (PA) applications, this purely analog 4-layer PCB au
 
 ## Fabricated PCB
 
-| Top View and Bottom View |
+| Top View | Bottom View |
 | :---: | :---: |
 | ![PCB Top View](images/pcb_p1.jpg) | ![PCB Bottom View](images/pcb_p2.jpg) |
 
