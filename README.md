@@ -54,7 +54,7 @@ The board is implemented on a 4-layer stack-up (`Signal – GND – PWR – Sign
 
 | SolidWorks Two-Part Enclosure CAD | Fabricated & Assembled Unit |
 | :---: | :---: |
-| ![SolidWorks 3D Enclosure CAD](images/enclosure1.jpg) | ![Assembled 3D Printed Enclosure](images/enclosure_p.jpg) |
+| ![SolidWorks 3D Enclosure CAD](images/enclosure1.jpeg) | ![Assembled 3D Printed Enclosure](images/enclosure_p.jpg) |
 
 ---
 
