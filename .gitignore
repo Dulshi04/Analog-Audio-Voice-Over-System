@@ -1,0 +1,32 @@
+# Altium Designer
+History/
+__Previews/
+Project Logs for */
+*.PrjPcbStructure
+*.SchDocPreview
+*.PcbDocPreview
+*.LOG
+
+# LTspice (raw waveform files are huge)
+*.raw
+*.fft
+*.log
+*.op.raw
+
+# SolidWorks
+~$*.SLDPRT
+~$*.SLDASM
+~$*.SLDDRW
+
+# LaTeX build artifacts
+*.aux
+*.bbl
+*.blg
+*.fdb_latexmk
+*.fls
+*.out
+*.synctex.gz
+*.toc
+
+# macOS
+.DS_Store
