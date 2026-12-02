@@ -64,7 +64,9 @@ The board is implemented on a 4-layer stack-up (`Signal – GND – PWR – Sign
 │   └── stl/                 # 3D-printable .stl files
 ├── docs/
 │   ├── final_report.pdf     # Compiled project report
-│   └── presentation.pdf     # Final presentation
+│   ├── presentation.pdf     # Final presentation
+│   ├── datasheet.pdf
+│   └── usermanual.pdf
 └── images/                  # Enclosure photos, schematics, and 2D/3D PCB renders
             
 ```
