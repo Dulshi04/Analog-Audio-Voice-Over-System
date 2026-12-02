@@ -79,8 +79,7 @@ Developed by undergraduate students of the **Department of Electronic and Teleco
 
 | Name | Primary Contributions | Links |
 | :--- | :--- | :--- |
-| **Kaluarachchi K. A. P. R.** | Analog circuit design, component selection, 4-layer PCB layout & routing | [GitHub](https://github.com/
-pasan_r_k_95) |
+| **Kaluarachchi K. A. P. R.** | Analog circuit design, component selection, 4-layer PCB layout & routing | [GitHub](https://github.com/pasan_r_k_95) |
 | **Sasmitha K. A. P.** | Initial circuit topology design, schematic capture, component selection | [GitHub](https://github.com/pasindusasmitha84) |
 | **Kothalawala D. H.** | Theoretical analysis, filter/biasing calculations, SolidWorks enclosure design | [GitHub](https://github.com/KothalawalaDH) |
 | **Ranaweera R. K. M. D. T.** | End-to-end LTspice transient simulation, SolidWorks enclosure co-design | [GitHub](https://github.com/Dulshi04) |
