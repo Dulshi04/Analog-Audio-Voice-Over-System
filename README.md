@@ -79,9 +79,10 @@ Developed by undergraduate students of the **Department of Electronic and Teleco
 
 | Name | Primary Contributions | Links |
 | :--- | :--- | :--- |
-| **Kaluarachchi K. A. P. R.** | Analog circuit design, component selection, 4-layer PCB layout & routing | [GitHub](https://github.com/username) · [LinkedIn](https://linkedin.com/in/username) |
-| **Sasmitha K. A. P.** | Initial circuit topology design, schematic capture, component selection | [GitHub](https://github.com/pasindusasmitha84) · [LinkedIn](https://linkedin.com/in/username) |
-| **Kothalawala D. H.** | Theoretical analysis, filter/biasing calculations, SolidWorks enclosure design | [GitHub](https://github.com/username) · [LinkedIn](https://linkedin.com/in/username) |
-| **Ranaweera R. K. M. D. T.** | End-to-end LTspice transient simulation, SolidWorks enclosure co-design | [GitHub](https://github.com/Dulshi04) · [LinkedIn](https://linkedin.com/in/username) |
+| **Kaluarachchi K. A. P. R.** | Analog circuit design, component selection, 4-layer PCB layout & routing | [GitHub](https://github.com/
+pasan_r_k_95) |
+| **Sasmitha K. A. P.** | Initial circuit topology design, schematic capture, component selection | [GitHub](https://github.com/pasindusasmitha84) |
+| **Kothalawala D. H.** | Theoretical analysis, filter/biasing calculations, SolidWorks enclosure design | [GitHub](https://github.com/KothalawalaDH) |
+| **Ranaweera R. K. M. D. T.** | End-to-end LTspice transient simulation, SolidWorks enclosure co-design | [GitHub](https://github.com/Dulshi04) |
 
 *All team members contributed collaboratively to system ideation, breadboard prototyping, SMD/through-hole soldering, hardware debugging, acoustic testing, and technical documentation.*
